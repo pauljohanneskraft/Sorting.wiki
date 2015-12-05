@@ -1,0 +1,1 @@
+MergeSort is a sorting algorithm.
