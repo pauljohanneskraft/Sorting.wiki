@@ -1,4 +1,4 @@
-BubbleSort is a sorting algorithm. 
+BubbleSort is a sorting algorithm. Normally being a in-place-algorithm, it is implemented as out-of-place-algorithm, too, which is more memory-intensive but is needed in some situations.
 
 ## How it works
 By iterating over the given array, the bubbleSort-algorithm tests if the element at the place of the iterator is actually "bigger" than the element at at the next place (iterator+1) and if so, it swaps these values. 
