@@ -34,7 +34,7 @@ func bubbleSort<T: Comparable>(inout array: [T]) {
 
 ### Out of Place
 ``` Swift
-func bubbleSort<T: Comparable>(array: [T]) -> [T] {
+func bubbleSort<T: Comparable>(var array: [T]) -> [T] {
 	var didChange = false
 	repeat
 	{
