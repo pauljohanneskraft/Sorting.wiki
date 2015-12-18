@@ -5,12 +5,13 @@ By iterating over the given array, the bubbleSort-algorithm tests if the element
 
 The array will be iterated until in one run there was no swap (so, the array is sorted), in the worst-case-scenario this will happen after n (being the count of the array) iterations (that means there have been around n<sup>2</sup> comparisons, (n-1)<sup>2</sup> to be precise). 
 
-So the best-case-performance of the algorithm is O(n), the worst-case-performance is O(n<sup>2</sup>).
-
 [more information](https://en.wikipedia.org/wiki/Bubble_sort)
 
-## Use cases
-BubbleSort, with a worst-case-performance of O(n<sup>2</sup>) shouldn't be used with arrays that are pretty long long, because BubbleSort is one of the slowest sorting algorithms. It works best when used for sorting small, nearly-sorted arrays, because if only one or two changes have to be made it is probably even faster than quickSort.
+## Use cases / performance
+
+The best-case-performance of bubbleSort is O(n), the worst-case-performance is O(n<sup>2</sup>).
+
+BubbleSort shouldn't be used with arrays that are pretty long long, because BubbleSort is one of the slowest sorting algorithms. It works best when used for sorting small, nearly-sorted arrays, because if only one or two changes have to be made it is probably even faster than quickSort.
 
 Normally being an in-place-algorithm, it is implemented as out-of-place-algorithm, too, which is more memory-intensive but is needed in some situations.
 
