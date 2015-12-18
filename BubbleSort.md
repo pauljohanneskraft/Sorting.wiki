@@ -22,7 +22,7 @@ func bubbleSort<T: Comparable>(inout array: [T]) {
 }
 ```
 
-### returning the sorted array
+### Out of Place
 ``` Swift
 func bubbleSort<T: Comparable>(array: [T]) -> [T] {
 	var didChange = false
