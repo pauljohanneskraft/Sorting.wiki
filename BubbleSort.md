@@ -3,8 +3,7 @@ BubbleSort is a sorting algorithm.
 ```Swift
 func bubbleSort<T: Comparable>(inout unsorted: [T]) {
     var didChange = false
-    repeat
-    {
+    repeat {
 	didChange = false
 	for i in 0..<sorted.count - 1 {
 	    if sorted[i+1] < sorted[i] {
