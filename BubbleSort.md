@@ -65,21 +65,21 @@ public static void bubbleSort(Comparable[] array) {
 ### Out of Place
 
 ``` Java
-	public static Comparable[] bubbleSort(Comparable[] givenArray) {
-		Comparable[] array = givenArray.clone();
-		boolean didChange = false;
-		do {
-			didChange = false;
-			for(int i = 0; i < array.length-1; i++) {
-				if(array[i].compareTo(array[i+1]) > 0) {
-					didChange = true;
-					Comparable tmp = array[i];
-					array[i] = array[i+1];
-					array[i+1] = tmp;
-				}
+public static Comparable[] bubbleSort(Comparable[] givenArray) {
+	Comparable[] array = givenArray.clone();
+	boolean didChange = false;
+	do {
+		didChange = false;
+		for(int i = 0; i < array.length-1; i++) {
+			if(array[i].compareTo(array[i+1]) > 0) {
+				didChange = true;
+				Comparable tmp = array[i];
+				array[i] = array[i+1];
+				array[i+1] = tmp;
 			}
 		}
-		while(didChange);
-		return array;
 	}
+	while(didChange);
+	return array;
+}
 ```
