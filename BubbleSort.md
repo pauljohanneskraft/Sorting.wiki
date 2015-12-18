@@ -45,7 +45,7 @@ func bubbleSort<T: Comparable>(array: [T]) -> [T] {
 ### In Place
 
 ``` Java
-public static void sort(Comparable[] array) {
+public static void bubbleSort(Comparable[] array) {
 		boolean didChange = false;
 		do
 		{
