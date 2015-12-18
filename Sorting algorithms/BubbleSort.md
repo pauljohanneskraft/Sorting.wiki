@@ -1,6 +1,6 @@
 BubbleSort is a sorting algorithm. 
 
-## How it works
+# How it works
 By iterating over the given array, the bubbleSort-algorithm tests if the element at the place of the iterator is actually "bigger" than the element at at the next place (iterator+1) and if so, it swaps these values. 
 
 The array will be iterated until in one run there was no swap (so, the array is sorted), in the worst-case-scenario this will happen after n (being the count of the array) iterations (that means there have been around n<sup>2</sup> comparisons, (n-1)<sup>2</sup> to be precise). 
@@ -14,7 +14,8 @@ BubbleSort, with a worst-case-performance of O(n<sup>2</sup>) shouldn't be used 
 
 Normally being an in-place-algorithm, it is implemented as out-of-place-algorithm, too, which is more memory-intensive but is needed in some situations.
 
-## Swift implementation
+#implementations
+## Swift
 ### In Place
 ```Swift
 func bubbleSort<T: Comparable>(inout array: [T]) {
@@ -51,7 +52,7 @@ func bubbleSort<T: Comparable>(var array: [T]) -> [T] {
 }
 ```
 
-## Java implementation
+## Java
 ### In Place
 
 ``` Java
