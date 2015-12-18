@@ -9,7 +9,7 @@ The name derives from the idea that bubbles are rising, just a "big" element is 
 
 [more information](https://en.wikipedia.org/wiki/Bubble_sort)
 
-## Use cases / performance
+## Performance
 
 The best-case-performance of bubbleSort is O(n), the worst-case-performance is O(n<sup>2</sup>).
 
@@ -17,7 +17,7 @@ BubbleSort shouldn't be used with arrays that are pretty long long, because Bubb
 
 Normally being an in-place-algorithm, in the following it is implemented as out-of-place-algorithm, too, which is more memory-intensive but is needed in some situations.
 
-#implementations
+# Implementations
 ## Swift
 ### In Place
 ```Swift
