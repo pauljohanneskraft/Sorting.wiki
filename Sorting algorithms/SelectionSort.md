@@ -7,11 +7,11 @@ SelectionSort is a sorting algorithm.
 func selectionSort<T: Comparable>(inout array: [T]) {
 	var leftIndex = 0
 	repeat {
-		var min = leftIndex
+		var minIndex = leftIndex
 		for i in leftIndex+1..<array.count {
-			if(array[i] < array[min]) { min = i }
+			if(array[i] < array[minIndex]) { minIndex = i }
 		}
-		(array[leftIndex], array[min]) = (array[min], array[leftIndex]) //swap
+		(array[leftIndex], array[minIndex]) = (array[minIndex], array[leftIndex]) //swap
 		leftIndex++
 	}
 	while (leftIndex < array.count);
