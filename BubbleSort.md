@@ -47,17 +47,14 @@ func bubbleSort<T: Comparable>(array: [T]) -> [T] {
 ``` Java
 public static void bubbleSort(Comparable[] array) {
 	boolean didChange = false;
-	do
-	{
+	do {
 		didChange = false;
-		for(int i = 0; i < array.length-1; i++)
-		{
-			if(array[i].compareTo(array[i+1]))
-			{
+		for(int i = 0; i < array.length-1; i++) {
+			if(array[i].compareTo(array[i+1])) {
 				didChange = true;
 				Integer tmp = array[i];
-									array[i] = array[i+1];
-									array[i+1] = tmp;
+				array[i] = array[i+1];
+				array[i+1] = tmp;
 			}
 		}
 	}
