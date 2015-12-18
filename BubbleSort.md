@@ -4,7 +4,7 @@ BubbleSort is a sorting algorithm.
 func bubbleSort<T: Comparable>(inout unsorted: [T]) {
     var didChange = false
     repeat {
-	didChange = false
+        didChange = false
 	for i in 0..<sorted.count - 1 {
 	    if sorted[i+1] < sorted[i] {
 		didChange = true
