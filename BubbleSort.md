@@ -3,7 +3,7 @@ BubbleSort is a sorting algorithm.
 ## How it works
 By iterating over the given array, the bubbleSort-algorithm tests if the element at the place of the iterator is actually "bigger" than the element at at the next place (iterator+1) and if so, it swaps these values. 
 
-The array will be iterated until in one run there was no swap (so, the array is sorted), in the worst-case-scenario this will happen after n (being the count of the array) iterations (that means there have been around n<sup>2</sup> comparisons, (n-1)<sup2>2</sup> to be precise). 
+The array will be iterated until in one run there was no swap (so, the array is sorted), in the worst-case-scenario this will happen after n (being the count of the array) iterations (that means there have been around n<sup>2</sup> comparisons, (n-1) <sup2>2</sup> to be precise). 
 
 So the best-case-performance of the algorithm is O(n), the worst-case-performance is O(n<sup>2</sup>).
 
