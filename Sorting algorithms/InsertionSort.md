@@ -20,7 +20,7 @@ func insertionSort<T: Comparable>(inout array: [T]) {
 ```
 ### Out-of-place
 ```Swift
-func insertionSort<T: Comparable>(array: [T]) -> [T] {
+func insertionSort<T: Comparable>(var array: [T]) -> [T] {
 	for i in 0..<array.count {
 		var k = 0
 		while(k < i && array[k] < array[i]) { k++ }
