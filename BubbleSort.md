@@ -3,14 +3,14 @@ BubbleSort is a sorting algorithm.
 ## Swift implementation
 ### In Place
 ```Swift
-func bubbleSort<T: Comparable>(inout unsorted: [T]) {
+func bubbleSort<T: Comparable>(inout array: [T]) {
 	var didChange = false
 	repeat {
 		didChange = false
-		for i in 0..<sorted.count - 1 {
-			if sorted[i+1] < sorted[i] {
+		for i in 0..<array.count - 1 {
+			if array[i+1] < array[i] {
 				didChange = true
-				sorted.insert(sorted.removeAtIndex(i+1), atIndex: i);
+				array.insert(array.removeAtIndex(i+1), atIndex: i);
 			}
 		}
 	}
@@ -20,20 +20,20 @@ func bubbleSort<T: Comparable>(inout unsorted: [T]) {
 
 ### returning the sorted array
 ``` Swift
-func bubbleSort<T: Comparable>(unsorted: [T]) -> [T] {
+func bubbleSort<T: Comparable>(array: [T]) -> [T] {
 	var didChange = false
 	repeat
 	{
 		didChange = false
-		for i in 0..<sorted.count - 1 {
-			if sorted[i+1] < sorted[i] {
+		for i in 0..<array.count - 1 {
+			if array[i+1] < array[i] {
 				didChange = true
-				sorted.insert(sorted.removeAtIndex(i+1), atIndex: i);
+				array.insert(array.removeAtIndex(i+1), atIndex: i);
 			}
 		}
 	}
 	while(didChange)
-	return sorted
+	return array
 }
 ```
 
