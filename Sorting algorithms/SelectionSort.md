@@ -5,15 +5,15 @@ SelectionSort is a sorting algorithm.
 ###In Place
 ```Swift
 func selectionSort<T: Comparable>(inout array: [T]) {
-	var left = 0
+	var leftIndex = 0
 	repeat {
-		var min = left
-		for i in left+1..<array.count {
+		var min = leftIndex
+		for i in leftIndex+1..<array.count {
 			if(array[i] < array[min]) { min = i }
 		}
-		(array[left], array[min]) = (array[min], array[left]) //swap
-		left++
+		(array[leftIndex], array[min]) = (array[min], array[leftIndex]) //swap
+		leftIndex++
 	}
-	while (left < array.count);
+	while (leftIndex < array.count);
 }
 ```
