@@ -7,7 +7,7 @@ This can even be done in the same array, as the elements at previous indices are
 ## Use Cases
 
 #implementations
-## Swift implementation
+## Swift
 ### In Place
 ```Swift
 func insertionSort<T: Comparable>(inout array: [T]) {
@@ -29,7 +29,7 @@ func insertionSort<T: Comparable>(array: [T]) -> [T] {
 	return sorted
 }
 ```
-## Java implementation
+## Java 
 ### In Place
 ```Java
 
