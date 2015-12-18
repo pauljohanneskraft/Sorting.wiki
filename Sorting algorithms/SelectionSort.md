@@ -11,8 +11,7 @@ func selectionSort<T: Comparable>(inout array: [T]) {
 		for i in left+1..<array.count {
 			if(array[i] < array[min]) { min = i }
 		}
-		(array[left], array[min]) = (array[min], array[left])
-                //swap
+		(array[left], array[min]) = (array[min], array[left]) //swap
 		left++
 	}
 	while (left < array.count);
