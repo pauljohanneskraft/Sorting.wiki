@@ -7,7 +7,7 @@ The array will be iterated until in one run there was no swap (so, the array is 
 
 So the best-case-performance of the algorithm is O(n), the worst-case-performance is O(n<sup>2</sup>).
 
-[more information about bubbleSort](https://en.wikipedia.org/wiki/Bubble_sort)
+[more information](https://en.wikipedia.org/wiki/Bubble_sort)
 
 ## Swift implementation
 ### In Place
