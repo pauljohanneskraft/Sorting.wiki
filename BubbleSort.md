@@ -1,6 +1,6 @@
 BubbleSort is a sorting algorithm.
 
-    func bubbleSort<T: Comparable>(inout unsorted: [T]) {
+```    func bubbleSort<T: Comparable>(inout unsorted: [T]) {
 	    var sorted : [T] = []
 	    for i in 0..<unsorted.count{
 		    sorted.append(unsorted[i]);
@@ -18,3 +18,4 @@ BubbleSort is a sorting algorithm.
 	    }
 	    while(didChange)
     }
+```
