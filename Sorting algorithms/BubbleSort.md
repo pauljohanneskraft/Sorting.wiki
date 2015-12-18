@@ -10,7 +10,7 @@ So the best-case-performance of the algorithm is O(n), the worst-case-performanc
 [more information](https://en.wikipedia.org/wiki/Bubble_sort)
 
 ## Use cases
-BubbleSort, with a worst-case-performance of O(n<sup>2</sup>) shouldn't be used with arrays that are pretty long long, because BubbleSort is one of the slowest sorting algorithms. It is best when used for sorting small, nearly-sorted arrays, because if only one or two changes have to be made it is probably even faster than quickSort.
+BubbleSort, with a worst-case-performance of O(n<sup>2</sup>) shouldn't be used with arrays that are pretty long long, because BubbleSort is one of the slowest sorting algorithms. It works best when used for sorting small, nearly-sorted arrays, because if only one or two changes have to be made it is probably even faster than quickSort.
 
 Normally being an in-place-algorithm, it is implemented as out-of-place-algorithm, too, which is more memory-intensive but is needed in some situations.
 
