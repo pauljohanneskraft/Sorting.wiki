@@ -19,6 +19,7 @@ func bubbleSort<T: Comparable>(inout unsorted: [T]) {
 ```
 
 ### returning the sorted array
+``` Swift
 func bubbleSort<T: Comparable>(unsorted: [T]) -> [T] {
 	var didChange = false
 	repeat
@@ -34,3 +35,6 @@ func bubbleSort<T: Comparable>(unsorted: [T]) -> [T] {
 	while(didChange)
 	return sorted
 }
+```
+
+## Java
