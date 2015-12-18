@@ -1,6 +1,6 @@
 BubbleSort is a sorting algorithm.
 
-<code> 
+```Swift
     func bubbleSort<T: Comparable>(inout unsorted: [T]) {
 	    var sorted : [T] = []
 	    for i in 0..<unsorted.count{
@@ -19,4 +19,4 @@ BubbleSort is a sorting algorithm.
 	    }
 	    while(didChange)
     }
-</code>
+```
