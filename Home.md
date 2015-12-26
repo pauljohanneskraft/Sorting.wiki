@@ -9,3 +9,5 @@ The different algorithms shown here are:
 - [[MergeSort]]
 - [[QuickSort]]
 - [[IntroSort]]
+- [[CountSort]]
+- [[BinaryTreeSort]]
